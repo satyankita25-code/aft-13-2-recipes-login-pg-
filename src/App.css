@@ -1,0 +1,25 @@
+div{
+  margin: 40px;
+  border: gray 1px solid;
+  padding-bottom: 20px;
+  text-align: start;
+  padding-left: 30px;
+  width: 40vh;
+  
+}
+button{
+  margin-left: 90px;
+  padding: 10px;
+  border-radius: 5px;
+  
+  
+
+}
+span{
+  font-size: 30px;
+  font-weight: 600;
+  color: white;
+}
+h1{
+  margin-left: 90px;
+}
